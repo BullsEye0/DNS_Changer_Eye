@@ -6,13 +6,13 @@ This Python script aims to enhance your online privacy and security by automatic
 ## Why is this Important?
 Understanding and tweaking your DNS settings is crucial in the realm of ethical hacking. For a detailed guide on why DNS settings are so important, check out this comprehensive article on [HackingPassion.com](https://hackingpassion.com/why-your-dns-settings-could-make-or-break-your-hacking-career/).
 
-![DNS Changer Eye](logo-dns-changer-eye.png)
+![DNS Changer Eye](images/logo-dns-changer-eye.png)
 
 ****
 
 ## Features
 - Automatically rotates DNS settings
-- Utilizes a list of 64 reputable DNS servers
+- Utilizes a list of 34 reputable DNS servers
 - Enhances online privacy and security
 
 ****
@@ -34,7 +34,7 @@ cd DNS_Changer_Eye
 2. **Create a virtual environment (recommended):**
 ```bash
 python3 -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
+source venv/bin/activate
 ```
 
 ****
@@ -66,47 +66,48 @@ The script includes the following DNS servers:
 - Quad9: 9.9.9.9, 149.112.112.112
 - OpenDNS: 208.67.222.222, 208.67.220.220
 - Verisign: 64.6.64.6, 64.6.65.6
-- UncensoredDNS: 91.239.100.100, 89.233.43.71
 - CleanBrowsing: 185.228.168.9, 185.228.169.9
 - Yandex: 77.88.8.8, 77.88.8.1
-- AdGuard: 176.103.130.130, 176.103.130.131
-- DNS Advantage: 156.154.70.1, 156.154.71.1
-- Norton: 199.85.126.10, 199.85.127.10
-- GreenTeam: 81.218.119.11, 209.88.198.133
+- Yandex Safe: 77.88.8.88, 77.88.8.2
+- Yandex Family: 77.88.8.7, 77.88.8.3
+- AdGuard: 94.140.14.14, 94.140.15.15
+- UltraDNS: 156.154.70.1, 156.154.71.1
 - SafeDNS: 195.46.39.39, 195.46.39.40
-- SmartViper: 208.76.50.50, 208.76.51.51
 - Dyn: 216.146.35.35, 216.146.36.36
-- FreeDNS: 37.235.1.174, 37.235.1.177
-- Alternate DNS: 198.101.242.72, 23.253.163.53
-- puntCAT: 109.69.8.51
-- Quad101: 101.101.101.101, 101.102.103.104
-- FDN: 80.67.169.12, 80.67.169.40
-- OpenNIC: 185.121.177.177, 185.121.177.53
-- AS250.net: 195.10.46.179, 212.82.225.7
-- Orange: 194.168.4.100, 194.168.8.100
-- SingNet: 203.122.222.6, 203.122.223.6
+- Hurricane Electric: 74.82.42.42
+- DNS.WATCH: 84.200.69.80, 84.200.70.40
+- Comodo Secure DNS: 8.26.56.26, 8.20.247.20
+- Lightning Wire Labs: 81.3.27.54
 - Level3: 209.244.0.3, 209.244.0.4
-- Belgian ISP Telenet: 109.88.203.3, 62.197.111.140
-- Sprintlink: 194.38.104.56, 194.38.105.56
-- Vodafone NZ: 203.118.141.194, 203.118.141.195
-- Vodafone NZ 2: 203.79.252.114, 203.79.252.115
+- Quad101: 101.101.101.101, 101.102.103.104
 
 ****
 
-# Contact with the coder
+## The book
+
+DNS Changer Eye is by Jolanda de Koff, the author of The Hacking Book: Think Like a Hacker. An Eye-Opening, Hands-On Guide to Ethical Hacking and Penetration Testing.
+
+<a href="https://link.amazon/B0eAVADTC"><img src="images/the-hacking-book.jpg" alt="The Hacking Book by Jolanda de Koff" width="260"></a>
+
+Get the book on Amazon: [link.amazon/B0eAVADTC](https://link.amazon/B0eAVADTC)
+(Paid Link)
+
+****
+
+# Contact the coder
 Social Networks - Connect
 
 * Website [HackingPassion.com](https://hackingpassion.com)
-
-* [Facebook Personal](https://www.facebook.com/profile.php?id=100069546190609)
 
 * [linkedin](https://www.linkedin.com/in/jolandadekoff/)
 
 * [Youtube](https://www.youtube.com/@HackingPassion)
 
-* [Facebook Page](https://www.facebook.com/ethical.hack.group)
+* [Facebook Page](https://www.facebook.com/ethical.hack.group/)
 
 * [Facebook Group](https://www.facebook.com/groups/ethical.hack.group/)
+
+* Email: [info@hackingpassion.com](mailto:info@hackingpassion.com)
 
 
 ***
